@@ -1,0 +1,21 @@
+#include<stdio.h>
+#include<stdbool.h>
+#include<math.h>
+bool divisible (int n1){
+    if(n1%7==0){
+        return 1;
+        
+    }else{
+        return 0;
+        
+    }
+}
+
+void main(){
+    int n;
+    scanf("%d",&n);
+    printf("%d",divisible(n));
+
+   
+
+}
